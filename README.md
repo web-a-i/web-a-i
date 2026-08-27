@@ -1,4 +1,4 @@
-## Hi there 👋
+## hi! we are webai studio 🛫
 
 <!--
 **web-a-i/web-a-i** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
